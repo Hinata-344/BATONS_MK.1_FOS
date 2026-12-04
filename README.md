@@ -23,7 +23,8 @@
 
 ## プログラム
 
-- [`firmware/FOS_MK1/FOS_MK1.ino`](firmware/FOS_MK1/FOS_MK1.ino) — 発表スライド8ページ目からの書き起こし
+- [`firmware/FOS_MK1/FOS_MK1.ino`](firmware/FOS_MK1/FOS_MK1.ino) — FOS MK.1の元ファイル
+- [`firmware/fos_MK2/fos_MK2.ino`](firmware/fos_MK2/fos_MK2.ino) — FOSの2本目のスケッチ(超音波+モーター+サーボ)
 
 再ビルドは未確認。
 
